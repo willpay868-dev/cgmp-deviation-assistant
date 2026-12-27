@@ -1,0 +1,5 @@
+# Dev / quality-gate tools (local equivalents of the CI quality gates).
+# Installed and verified locally Dec 26, 2026.
+pytest==9.2.0
+ruff==0.17.8
+bandit==1.9.4
