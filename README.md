@@ -1,9 +1,10 @@
 # cGMP Deviation Investigation Assistant — with a Deterministic Verification Gate
 
-**Status: LOCAL ONLY — synthetic data, not production, not validated,
+**Status: synthetic data, not production, not validated,
 never used at a real plant, never connected to any QMS.**
-Nothing is deployed, published, or pushed. This is a local
-proof-of-work system built and evaluated on this machine.
+The code is published in this repository as proof of work; the
+system itself is not deployed or hosted anywhere. It was built and
+evaluated locally.
 
 ## What this is
 
