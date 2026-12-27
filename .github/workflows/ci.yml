@@ -1,8 +1,7 @@
-# CI quality gates — AUTHORED AND STAGED LOCALLY ONLY (Dec 26, 2026).
-# This repository has not been pushed anywhere. This workflow takes
-# effect only if/when Will separately approves creating a remote repo
-# and pushing. It runs the same checks verified locally:
+# CI quality gates (Dec 26, 2026).
+# Runs the same checks verified locally:
 # pytest (22 tests), ruff, bandit, and the deterministic gate eval.
+
 name: ci
 
 on:
