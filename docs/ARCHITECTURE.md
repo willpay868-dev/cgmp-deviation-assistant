@@ -126,10 +126,9 @@ changes and the gate is re-run.
 - bandit — clean on all Dec 26 code; 6 pre-existing Low findings in
   `app/gemini_transport.py` / `app/ingest.py`, recorded in the report.
 - `.github/workflows/ci.yml` — the same checks as a GitHub Actions
-  workflow, authored and staged locally only; this repo has never
-  been pushed.
+  workflow, running on every push.
 
-## Hard limits (by design, not by omission)
+ ## Hard limits (by design, not by omission)
 
 - Scope: temperature/sterilization excursions only; batch records +
   temperature logs only. Other deviation types are out of scope.
