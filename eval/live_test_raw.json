@@ -1,0 +1,26 @@
+{
+  "case_id": "syn-001",
+  "question": "A fill line operator notices the room temperature monitor reading above the (fictional) SOP limit for 20 minutes. What are the first investigation steps?",
+  "model": "gemini-3.5-flash",
+  "latency_s": 21.43,
+  "retried_503": false,
+  "retrieved_ids": [
+    "doc-001",
+    "doc-018",
+    "doc-009"
+  ],
+  "expected_reference_ids": [
+    "doc-001"
+  ],
+  "expected_doc_retrieved": true,
+  "expected_doc_cited_in_answer": [
+    "doc-001"
+  ],
+  "answer": "Based on the provided context, the first steps to take when a monitored room exceeds its SOP temperature limit are:\n\n1. Segregate the material exposed during the excursion window.\n2. Record the time, observer, and location contemporaneously.\n3. Notify QA.\n4. Open a deviation.\n5. Verify the monitor calibration with an independent reading before assessing product impact.\n\n[doc-001]",
+  "expected_answer_points": [
+    "Segregate/quarantine any material filled during the excursion window",
+    "Record the observation contemporaneously with time, observer, and location (ALCOA+)",
+    "Notify QA and open a deviation record before proposing a cause",
+    "Check the monitor calibration status and a second independent temperature reading"
+  ]
+}

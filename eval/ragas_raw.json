@@ -1,0 +1,48 @@
+{
+  "label": "SYNTHETIC corpus, local retrieval \u2014 NOT production metrics",
+  "judge_and_generation_model": "gemini-3.5-flash via custom.google-gemini vault connector helper",
+  "embeddings": "fastembed BAAI/bge-small-en-v1.5 (local)",
+  "ragas_version": "0.4.4",
+  "judge_call_count": 21,
+  "judge_pacing": "serialized, one call start per 13s, single attempt (max_workers=1, max_retries=1); a 503 retry inside the transport would be an extra physical call not in judge_call_count",
+  "n_cases_attempted": 3,
+  "n_generation_ok": 3,
+  "generation_failures": [],
+  "aggregates": {
+    "faithfulness": {
+      "mean_over_scored": 0.8572,
+      "n_scored": 2,
+      "n_failed_nan": 1
+    },
+    "answer_relevancy": {
+      "mean_over_scored": 0.8721,
+      "n_scored": 2,
+      "n_failed_nan": 1
+    },
+    "context_precision": {
+      "mean_over_scored": 1.0,
+      "n_scored": 2,
+      "n_failed_nan": 1
+    }
+  },
+  "per_case": [
+    {
+      "case_id": "syn-004",
+      "faithfulness": 0.7143,
+      "answer_relevancy": 0.8962,
+      "context_precision": 1.0
+    },
+    {
+      "case_id": "syn-005",
+      "faithfulness": null,
+      "answer_relevancy": 0.8481,
+      "context_precision": 1.0
+    },
+    {
+      "case_id": "syn-006",
+      "faithfulness": 1.0,
+      "answer_relevancy": null,
+      "context_precision": null
+    }
+  ]
+}

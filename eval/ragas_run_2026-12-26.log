@@ -1,0 +1,87 @@
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:210: DeprecationWarning: Importing answer_relevancy from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import AnswerRelevancy
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:210: DeprecationWarning: Importing context_precision from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import ContextPrecision
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:210: DeprecationWarning: Importing faithfulness from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import Faithfulness
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:140: DeprecationWarning: LangchainLLMWrapper is deprecated and will be removed in a future version. Use llm_factory instead: from openai import OpenAI; from ragas.llms import llm_factory; llm = llm_factory('gpt-4o-mini', client=OpenAI(api_key='...'))
+  return (LangchainLLMWrapper(HelperLLM()),
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:141: DeprecationWarning: LangchainEmbeddingsWrapper is deprecated and will be removed in a future version. Use the modern embedding providers instead: embedding_factory('openai', model='text-embedding-3-small', client=openai_client) or from ragas.embeddings import OpenAIEmbeddings, GoogleEmbeddings, HuggingFaceEmbeddings
+  LangchainEmbeddingsWrapper(LocalEmbeddings()))
+reusing 3 saved generation records selected by --cases syn-004,syn-005,syn-006
+Evaluating:   0%|          | 0/9 [00:00<?, ?it/s][judge] call 1 starting (paced, serialized)
+[judge] call 2 starting (paced, serialized)
+Evaluating:  11%|█         | 1/9 [01:12<09:40, 72.50s/it][judge] call 3 starting (paced, serialized)
+[judge] call 4 starting (paced, serialized)
+[judge] call 5 starting (paced, serialized)
+Evaluating:  22%|██▏       | 2/9 [02:36<09:13, 79.10s/it][judge] call 6 starting (paced, serialized)
+[judge] call 7 starting (paced, serialized)
+[judge] call 8 starting (paced, serialized)
+Evaluating:  33%|███▎      | 3/9 [03:44<07:24, 74.11s/it][judge] call 9 starting (paced, serialized)
+Exception raised in Job[3]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 83, in <module>
+    main()
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 79, in main
+    generate(args.model, args.prompt)
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 59, in generate
+    data = call(request)
+           ^^^^^^^^^^^^^
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 33, in call
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=60) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+ )
+Evaluating:  44%|████▍     | 4/9 [05:10<06:34, 78.97s/it][judge] call 10 starting (paced, serialized)
+[judge] call 11 starting (paced, serialized)
+[judge] call 12 starting (paced, serialized)
+Evaluating:  56%|█████▌    | 5/9 [07:06<06:08, 92.19s/it][judge] call 13 starting (paced, serialized)
+[judge] call 14 starting (paced, serialized)
+[judge] call 15 starting (paced, serialized)
+Evaluating:  67%|██████▋   | 6/9 [09:01<04:59, 99.94s/it][judge] call 16 starting (paced, serialized)
+[judge] call 17 starting (paced, serialized)
+Evaluating:  78%|███████▊  | 7/9 [10:07<02:57, 88.91s/it][judge] call 18 starting (paced, serialized)
+Exception raised in Job[7]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h33m48.021582744s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more abo)
+Evaluating:  89%|████████▉ | 8/9 [10:08<01:00, 60.78s/it][judge] call 19 starting (paced, serialized)
+[judge] call 20 starting (paced, serialized)
+[judge] call 21 starting (paced, serialized)
+Exception raised in Job[8]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h32m37.869447217s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more abo)
+Evaluating: 100%|██████████| 9/9 [11:18<00:00, 63.71s/it]Evaluating: 100%|██████████| 9/9 [11:18<00:00, 75.37s/it]
+{
+  "faithfulness": {
+    "mean_over_scored": 0.8572,
+    "n_scored": 2,
+    "n_failed_nan": 1
+  },
+  "answer_relevancy": {
+    "mean_over_scored": 0.8721,
+    "n_scored": 2,
+    "n_failed_nan": 1
+  },
+  "context_precision": {
+    "mean_over_scored": 1.0,
+    "n_scored": 2,
+    "n_failed_nan": 1
+  }
+}
+n attempted=3 generation_ok=3
+EXIT:0

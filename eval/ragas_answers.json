@@ -1,0 +1,382 @@
+[
+  {
+    "case_id": "syn-001",
+    "question": "A fill line operator notices the room temperature monitor reading above the (fictional) SOP limit for 20 minutes. What are the first investigation steps?",
+    "retrieved_ids": [
+      "doc-001",
+      "doc-018",
+      "doc-009"
+    ],
+    "retrieved_contexts": [
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact.",
+      "Power interruption during processing: A power interruption during processing requires recording duration and equipment state, holding in-process material under defined conditions, checking temperature-sensitive steps, and QA assessment of whether processing may resume or material must be rejected.",
+      "Pressure differential alarm: A sustained pressure differential alarm between classified areas requires stopping exposed operations as procedure directs, checking door status and HVAC operation, notifying facilities and QA, and assessing contamination risk for product exposed during the alarm."
+    ],
+    "reference": "Segregate/quarantine any material filled during the excursion window; Record the observation contemporaneously with time, observer, and location (ALCOA+); Notify QA and open a deviation record before proposing a cause; Check the monitor calibration status and a second independent temperature reading",
+    "gen_status": "ok",
+    "gen_latency_s": 4.73,
+    "answer": "Based on the retrieved context, the first steps to take when a room temperature monitor exceeds the SOP limit are:\n\n1. Segregate material exposed during the excursion window.\n2. Record the time observed (recorded as \"time observer\" in procedure) and location contemporaneously.\n3. Notify QA.\n4. Open a deviation.\n5. Verify monitor calibration with an independent reading before assessing product impact.\n\n[doc-001]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-002",
+    "question": "During a fictional batch record review, a signature and date are missing for an in-process check. How should this be handled?",
+    "retrieved_ids": [
+      "doc-002",
+      "doc-014",
+      "doc-015"
+    ],
+    "retrieved_contexts": [
+      "Missing signature in batch record: A missing signature or date is never backdated and never signed for another person. Document the omission through the record-correction or deviation process, interview the person who performed the check, obtain a contemporaneous attestation only if procedure permits, and let QA assess batch disposition before release.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory.",
+      "Data entry correction: Paper and electronic corrections preserve the original entry, show who corrected it and when, and state the reason. Correction fluid, overwriting, and backdating are prohibited. Audit trails are reviewed for electronic changes."
+    ],
+    "reference": "Do not backdate or sign on another person's behalf; Document the omission in a deviation or record-correction process per GDP; Interview the operator who performed the check and record a contemporaneous attestation if permitted by procedure; Assess impact on batch disposition with QA before release",
+    "gen_status": "ok",
+    "gen_latency_s": 35.43,
+    "answer": "Based on the provided context, a missing signature and date in a batch record should be handled as follows:\n\n* **Do not backdate or sign for someone else:** Never backdate a missing signature or date, and never sign on behalf of another person [doc-002].\n* **Document the omission:** Record the missing signature/date through the standard record-correction or deviation process [doc-002].\n* **Interview personnel:** Interview the person who performed the check [doc-002].\n* **Obtain attestation if allowed:** Obtain a contemporaneous attestation only if the applicable procedure permits it [doc-002].\n* **QA Assessment:** Allow Quality Assurance (QA) to assess the batch disposition prior to release [doc-002].\n\n[doc-002]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-003",
+    "question": "A fictional autoclave cycle aborts before reaching the sterilization hold time. What should the investigation checklist include?",
+    "retrieved_ids": [
+      "doc-003",
+      "doc-007",
+      "doc-014"
+    ],
+    "retrieved_contexts": [
+      "Aborted sterilization cycle: A load from an aborted autoclave cycle that did not reach sterilization hold is treated as non-sterile and quarantined. Preserve the cycle record, investigate steam supply door seal and sensors with maintenance, and return the unit to service only after required requalification and QA sign-off.",
+      "Cleaning verification failure: A failed cleaning verification result keeps equipment out of service. Quarantine product made since the last acceptable cleaning if applicable, investigate cleaning agent concentration contact time and coverage, reclean, and require passing verification before use.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory."
+    ],
+    "reference": "Treat the load as non-sterile and quarantine it; Preserve the cycle printout/electronic record as evidence; Check for utility or equipment faults (steam supply, door seal, sensor) with maintenance; Require a successful requalification/empty-chamber cycle per procedure before returning to service, with QA sign-off",
+    "gen_status": "ok",
+    "gen_latency_s": 43.52,
+    "answer": "Based on the retrieved context, the steps for an aborted autoclave cycle that did not reach sterilization hold include:\n\n* Treat the load as non-sterile and quarantine it.\n* Preserve the cycle record.\n* Investigate the steam supply, door seal, and sensors with maintenance.\n* Return the unit to service only after completing required requalification and obtaining QA sign-off.\n\n[doc-003]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-004",
+    "question": "During a fictional packaging run, labels from the previous product are found after line clearance was signed off. What happens first?",
+    "retrieved_ids": [
+      "doc-004",
+      "doc-005",
+      "doc-019"
+    ],
+    "retrieved_contexts": [
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart.",
+      "Label reconciliation discrepancy: When issued, used, destroyed, and returned labels do not reconcile, quarantine affected finished product, recount under second-person verification, search the area for stray labels, and assess mix-up risk with QA before any release decision.",
+      "Foreign material found in product: Foreign material found in product triggers quarantine of the batch and related batches, preservation of the material for identification, inspection of equipment for source, and QA risk assessment before disposition."
+    ],
+    "reference": "Stop the line and segregate product made since clearance; Reconcile labels and materials; Notify QA and open a deviation; Re-perform clearance with independent verification",
+    "gen_status": "ok",
+    "gen_latency_s": 8.23,
+    "answer": "Based on the context, if labels from a previous product are found after line clearance, the first step is to **stop the line** [doc-004]. \n\nThe full sequence of required steps outlined in the context includes:\n1. Stop the line [doc-004].\n2. Segregate product made since clearance [doc-004].\n3. Reconcile labels and materials [doc-004].\n4. Notify QA [doc-004].\n5. Re-perform clearance with independent verification before restart [doc-004].",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-005",
+    "question": "Fictional label counts do not reconcile at the end of a run. How is the discrepancy investigated?",
+    "retrieved_ids": [
+      "doc-005",
+      "doc-004",
+      "doc-015"
+    ],
+    "retrieved_contexts": [
+      "Label reconciliation discrepancy: When issued, used, destroyed, and returned labels do not reconcile, quarantine affected finished product, recount under second-person verification, search the area for stray labels, and assess mix-up risk with QA before any release decision.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart.",
+      "Data entry correction: Paper and electronic corrections preserve the original entry, show who corrected it and when, and state the reason. Correction fluid, overwriting, and backdating are prohibited. Audit trails are reviewed for electronic changes."
+    ],
+    "reference": "Quarantine affected finished product; Recount with second-person verification; Search the area for stray labels; QA assesses mix-up risk before release",
+    "gen_status": "ok",
+    "gen_latency_s": 18.91,
+    "answer": "Based on the provided context, when label counts (issued, used, destroyed, and returned labels) do not reconcile, the discrepancy is investigated and handled through the following steps:\n\n1. **Quarantine** the affected finished product.\n2. **Recount** the labels under second-person verification.\n3. **Search** the area for stray labels.\n4. **Assess mix-up risk** with QA before making any release decision.\n\n[doc-005]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-006",
+    "question": "A fictional laboratory result is out of specification and an analyst proposes retesting until it passes. What is correct?",
+    "retrieved_ids": [
+      "doc-006",
+      "doc-007",
+      "doc-004"
+    ],
+    "retrieved_contexts": [
+      "Out-of-specification result handling: An out-of-specification result is not invalidated by retesting alone. Preserve original data, open a laboratory investigation, check calculations instruments and sample handling for an assignable cause, and expand to manufacturing only under QA direction.",
+      "Cleaning verification failure: A failed cleaning verification result keeps equipment out of service. Quarantine product made since the last acceptable cleaning if applicable, investigate cleaning agent concentration contact time and coverage, reclean, and require passing verification before use.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart."
+    ],
+    "reference": "Retesting alone does not invalidate the result; Preserve original data and open a lab investigation; Check calculations, instruments, and sample handling for assignable cause; Expand to manufacturing only under QA direction",
+    "gen_status": "ok",
+    "gen_latency_s": 28.62,
+    "answer": "Based on the provided context, retesting until a result passes is incorrect because an out-of-specification (OOS) result cannot be invalidated by retesting alone [doc-006]. \n\nThe correct investigation steps are:\n1. Preserve original data [doc-006].\n2. Open a laboratory investigation [doc-006].\n3. Check calculations, instruments, and sample handling for an assignable cause [doc-006].\n4. Expand the investigation to manufacturing only under QA direction [doc-006].",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-007",
+    "question": "A fictional cleaning verification swab fails after equipment was released. What are the steps?",
+    "retrieved_ids": [
+      "doc-007",
+      "doc-004",
+      "doc-014"
+    ],
+    "retrieved_contexts": [
+      "Cleaning verification failure: A failed cleaning verification result keeps equipment out of service. Quarantine product made since the last acceptable cleaning if applicable, investigate cleaning agent concentration contact time and coverage, reclean, and require passing verification before use.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory."
+    ],
+    "reference": "Keep equipment out of service; Assess product made since last acceptable cleaning; Investigate concentration, contact time, and coverage; Reclean and require passing verification before use",
+    "gen_status": "ok",
+    "gen_latency_s": 43.33,
+    "answer": "Based on [doc-007], the steps for a cleaning verification failure are:\n\n1. Keep the equipment out of service.\n2. Quarantine product made since the last acceptable cleaning, if applicable.\n3. Investigate the cleaning agent concentration, contact time, and coverage.\n4. Reclean the equipment.\n5. Require passing verification before using the equipment.",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-008",
+    "question": "An expired fictional raw material lot is found staged for the next batch. What should happen?",
+    "retrieved_ids": [
+      "doc-008",
+      "doc-004",
+      "doc-019"
+    ],
+    "retrieved_contexts": [
+      "Expired material found in staging: Expired material found in staging is immediately segregated and labeled to prevent use, inventory is checked for other expired lots, QA assesses whether any batch used the material, and disposition follows the material control procedure.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart.",
+      "Foreign material found in product: Foreign material found in product triggers quarantine of the batch and related batches, preservation of the material for identification, inspection of equipment for source, and QA risk assessment before disposition."
+    ],
+    "reference": "Segregate and label it to prevent use; Check inventory for other expired lots; QA assesses whether any batch used it; Disposition per material control procedure",
+    "gen_status": "ok",
+    "gen_latency_s": 36.03,
+    "answer": "Based on the provided context, when expired material is found in staging, the following steps should be taken:\n\n1. Immediately segregate and label the expired material to prevent use [doc-008].\n2. Check inventory for other expired lots [doc-008].\n3. QA must assess whether any batch used the material [doc-008].\n4. Follow the material control procedure for disposition [doc-008].",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-009",
+    "question": "A fictional classified area loses its pressure differential for an extended period. What is the response?",
+    "retrieved_ids": [
+      "doc-009",
+      "doc-001",
+      "doc-020"
+    ],
+    "retrieved_contexts": [
+      "Pressure differential alarm: A sustained pressure differential alarm between classified areas requires stopping exposed operations as procedure directs, checking door status and HVAC operation, notifying facilities and QA, and assessing contamination risk for product exposed during the alarm.",
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact.",
+      "Deviation overdue and CAPA effectiveness: Overdue deviations are escalated by age and risk, extensions require QA approval with justification, CAPA actions need owners and due dates, and effectiveness checks verify the problem did not recur before closure."
+    ],
+    "reference": "Stop exposed operations as procedure directs; Check doors and HVAC operation; Notify facilities and QA; Assess contamination risk for exposed product",
+    "gen_status": "ok",
+    "gen_latency_s": 20.43,
+    "answer": "Based on [doc-009], when there is a sustained pressure differential alarm between classified areas, the required response includes the following steps:\n\n1. Stop exposed operations as procedure directs.\n2. Check door status and HVAC operation.\n3. Notify facilities and QA.\n4. Assess contamination risk for product exposed during the alarm. [doc-009]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-010",
+    "question": "A fictional operator performed a GMP step before training was current. How is it handled?",
+    "retrieved_ids": [
+      "doc-010",
+      "doc-009",
+      "doc-001"
+    ],
+    "retrieved_contexts": [
+      "Untrained operator assigned: If an operator without current training performed a GMP task, stop further assignment, identify all batches and records touched, have QA assess product impact, retrain and document effectiveness, and review the scheduling control that allowed the assignment.",
+      "Pressure differential alarm: A sustained pressure differential alarm between classified areas requires stopping exposed operations as procedure directs, checking door status and HVAC operation, notifying facilities and QA, and assessing contamination risk for product exposed during the alarm.",
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact."
+    ],
+    "reference": "Stop further assignment to that task; Identify batches and records touched; QA assesses product impact; Retrain, document effectiveness, and fix the scheduling control",
+    "gen_status": "ok",
+    "gen_latency_s": 27.1,
+    "answer": "Based on the provided context, when an operator performs a GMP task without current training, it is handled using the following steps:\n\n1. Stop further assignment of the operator.\n2. Identify all batches and records touched by the operator.\n3. Have QA assess product impact.\n4. Retrain the operator and document training effectiveness.\n5. Review the scheduling control that allowed the assignment.\n\n[doc-010]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-011",
+    "question": "A fictional balance was used for a week past its calibration due date. What must be assessed?",
+    "retrieved_ids": [
+      "doc-011",
+      "doc-001",
+      "doc-020"
+    ],
+    "retrieved_contexts": [
+      "Calibration overdue instrument: Data from an instrument past its calibration due date is suspect. Remove it from service, identify measurements taken since the due date, assess impact with QA and metrology, calibrate, and evaluate whether results remain valid.",
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact.",
+      "Deviation overdue and CAPA effectiveness: Overdue deviations are escalated by age and risk, extensions require QA approval with justification, CAPA actions need owners and due dates, and effectiveness checks verify the problem did not recur before closure."
+    ],
+    "reference": "Remove the instrument from service; Identify measurements since the due date; QA and metrology assess data impact; Calibrate and evaluate result validity",
+    "gen_status": "ok",
+    "gen_latency_s": 22.93,
+    "answer": "Based on [doc-011], when an instrument is used past its calibration due date, the following actions and assessments must be performed:\n\n* **Remove the instrument from service.**\n* **Identify measurements:** Determine all measurements taken since the calibration due date.\n* **Assess impact:** Evaluate the overall impact in coordination with QA and metrology.\n* **Calibrate the instrument.**\n* **Evaluate validity:** Assess whether the results/measurements taken remain valid. \n\n[doc-011]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-012",
+    "question": "A fictional purified water result exceeds the alert limit but not the action limit. What follows?",
+    "retrieved_ids": [
+      "doc-012",
+      "doc-017",
+      "doc-009"
+    ],
+    "retrieved_contexts": [
+      "Water system alert limit: A purified water alert-limit excursion triggers increased monitoring and trend review, notification of QA and utilities, sanitization assessment, and product impact review for batches using water during the period. Action limits require deviation handling.",
+      "Environmental monitoring excursion: An environmental monitoring action-limit excursion requires organism identification where applicable, review of personnel and interventions, trend assessment, QA product impact evaluation, and enhanced monitoring until control is re-established.",
+      "Pressure differential alarm: A sustained pressure differential alarm between classified areas requires stopping exposed operations as procedure directs, checking door status and HVAC operation, notifying facilities and QA, and assessing contamination risk for product exposed during the alarm."
+    ],
+    "reference": "Increase monitoring and review trends; Notify QA and utilities; Assess sanitization need; Review product impact for batches using the water",
+    "gen_status": "ok",
+    "gen_latency_s": 12.0,
+    "answer": "Based on the provided context, a purified water alert-limit excursion triggers the following steps [doc-012]:\n\n* Increased monitoring and trend review\n* Notification of Quality Assurance (QA) and utilities\n* Sanitization assessment\n* Product impact review for batches using water during the period",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-013",
+    "question": "Glass breaks near fictional open product containers. What does the checklist include?",
+    "retrieved_ids": [
+      "doc-013",
+      "doc-004",
+      "doc-019"
+    ],
+    "retrieved_contexts": [
+      "Glass breakage near open product: Glass breakage near open product stops the operation, exposed product in the defined radius is rejected or quarantined per procedure, the area is cleared and inspected, fragments are accounted for, and QA approves restart.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart.",
+      "Foreign material found in product: Foreign material found in product triggers quarantine of the batch and related batches, preservation of the material for identification, inspection of equipment for source, and QA risk assessment before disposition."
+    ],
+    "reference": "Stop the operation; Reject or quarantine exposed product per procedure; Clear and inspect the area and account for fragments; QA approves restart",
+    "gen_status": "ok",
+    "gen_latency_s": 32.59,
+    "answer": "Based on the provided context, when glass breakage occurs near open product, the checklist includes the following steps:\n\n* Stop the operation.\n* Reject or quarantine exposed product in the defined radius per procedure.\n* Clear and inspect the area.\n* Account for fragments.\n* Obtain QA approval prior to restart.\n\n[doc-013]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-014",
+    "question": "The wrong fictional component was issued but not yet added to the batch. What are the steps?",
+    "retrieved_ids": [
+      "doc-014",
+      "doc-002",
+      "doc-005"
+    ],
+    "retrieved_contexts": [
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory.",
+      "Missing signature in batch record: A missing signature or date is never backdated and never signed for another person. Document the omission through the record-correction or deviation process, interview the person who performed the check, obtain a contemporaneous attestation only if procedure permits, and let QA assess batch disposition before release.",
+      "Label reconciliation discrepancy: When issued, used, destroyed, and returned labels do not reconcile, quarantine affected finished product, recount under second-person verification, search the area for stray labels, and assess mix-up risk with QA before any release decision."
+    ],
+    "reference": "Stop and quarantine component and batch; Verify identity by independent check; Reconcile inventory; QA decides disposition",
+    "gen_status": "error",
+    "gen_latency_s": 0.58,
+    "answer": null,
+    "gen_note": "helper generate failed (rc=1): HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h3m31.471575694s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more abou"
+  },
+  {
+    "case_id": "syn-015",
+    "question": "A fictional analyst needs to correct a handwritten entry. What are the GDP rules?",
+    "retrieved_ids": [
+      "doc-015",
+      "doc-014",
+      "doc-020"
+    ],
+    "retrieved_contexts": [
+      "Data entry correction: Paper and electronic corrections preserve the original entry, show who corrected it and when, and state the reason. Correction fluid, overwriting, and backdating are prohibited. Audit trails are reviewed for electronic changes.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory.",
+      "Deviation overdue and CAPA effectiveness: Overdue deviations are escalated by age and risk, extensions require QA approval with justification, CAPA actions need owners and due dates, and effectiveness checks verify the problem did not recur before closure."
+    ],
+    "reference": "Preserve the original entry; Show who corrected it, when, and why; No correction fluid, overwriting, or backdating; Review audit trail for electronic changes",
+    "gen_status": "ok",
+    "gen_latency_s": 33.31,
+    "answer": "Based on the provided context, the rules for correcting a handwritten (paper) data entry are as follows:\n\n* The correction must preserve the original entry.\n* It must show who corrected it and when.\n* It must state the reason for the correction.\n* The use of correction fluid, overwriting, and backdating are strictly prohibited.\n\n[doc-015]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-016",
+    "question": "A fictional process tweak was implemented before change approval. How is it treated?",
+    "retrieved_ids": [
+      "doc-016",
+      "doc-015",
+      "doc-014"
+    ],
+    "retrieved_contexts": [
+      "Change implemented without approval: A change made without approved change control is documented as a deviation, further rollout stops, QA and subject matter experts assess product and validation impact, and retrospective approval does not erase the deviation.",
+      "Data entry correction: Paper and electronic corrections preserve the original entry, show who corrected it and when, and state the reason. Correction fluid, overwriting, and backdating are prohibited. Audit trails are reviewed for electronic changes.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory."
+    ],
+    "reference": "Document it as a deviation; Stop further rollout; QA and experts assess product and validation impact; Retrospective approval does not erase the deviation",
+    "gen_status": "ok",
+    "gen_latency_s": 19.97,
+    "answer": "Based on the provided context, a change or process tweak implemented before change control approval is treated through the following steps:\n\n* It is documented as a deviation [doc-016].\n* Further rollout of the change stops immediately [doc-016].\n* QA and subject matter experts assess the impact on product and validation [doc-016].\n* Retrospective approval does not erase the documented deviation [doc-016].",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-017",
+    "question": "A fictional environmental monitoring result exceeds the action limit. What is investigated?",
+    "retrieved_ids": [
+      "doc-017",
+      "doc-012",
+      "doc-001"
+    ],
+    "retrieved_contexts": [
+      "Environmental monitoring excursion: An environmental monitoring action-limit excursion requires organism identification where applicable, review of personnel and interventions, trend assessment, QA product impact evaluation, and enhanced monitoring until control is re-established.",
+      "Water system alert limit: A purified water alert-limit excursion triggers increased monitoring and trend review, notification of QA and utilities, sanitization assessment, and product impact review for batches using water during the period. Action limits require deviation handling.",
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact."
+    ],
+    "reference": "Identify the organism where applicable; Review personnel and interventions; Assess trends; QA evaluates product impact and enhanced monitoring",
+    "gen_status": "ok",
+    "gen_latency_s": 18.22,
+    "answer": "Based on the provided context, when an environmental monitoring result exceeds the action limit, the following steps and areas are investigated and performed:\n\n* Organism identification (where applicable)\n* Review of personnel and interventions\n* Trend assessment\n* QA product impact evaluation\n* Enhanced monitoring until control is re-established [doc-017]",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-018",
+    "question": "Power is lost mid-way through a fictional temperature-sensitive process step. What happens?",
+    "retrieved_ids": [
+      "doc-018",
+      "doc-001",
+      "doc-009"
+    ],
+    "retrieved_contexts": [
+      "Power interruption during processing: A power interruption during processing requires recording duration and equipment state, holding in-process material under defined conditions, checking temperature-sensitive steps, and QA assessment of whether processing may resume or material must be rejected.",
+      "Temperature excursion response: When a monitored room exceeds its fictional SOP temperature limit, segregate material exposed during the excursion window, record time observer and location contemporaneously, notify QA, open a deviation, and verify monitor calibration with an independent reading before assessing product impact.",
+      "Pressure differential alarm: A sustained pressure differential alarm between classified areas requires stopping exposed operations as procedure directs, checking door status and HVAC operation, notifying facilities and QA, and assessing contamination risk for product exposed during the alarm."
+    ],
+    "reference": "Record duration and equipment state; Hold in-process material under defined conditions; Check temperature-sensitive steps; QA decides resume versus reject",
+    "gen_status": "error",
+    "gen_latency_s": 27.4,
+    "answer": null,
+    "gen_note": "helper generate failed (rc=1): HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
+  },
+  {
+    "case_id": "syn-019",
+    "question": "Foreign material is found in a fictional finished product sample. What are the first actions?",
+    "retrieved_ids": [
+      "doc-019",
+      "doc-008",
+      "doc-004"
+    ],
+    "retrieved_contexts": [
+      "Foreign material found in product: Foreign material found in product triggers quarantine of the batch and related batches, preservation of the material for identification, inspection of equipment for source, and QA risk assessment before disposition.",
+      "Expired material found in staging: Expired material found in staging is immediately segregated and labeled to prevent use, inventory is checked for other expired lots, QA assesses whether any batch used the material, and disposition follows the material control procedure.",
+      "Line clearance failure: If previous product or labels are found after line clearance, stop the line, segregate product made since clearance, reconcile labels and materials, notify QA, and re-perform clearance with independent verification before restart."
+    ],
+    "reference": "Quarantine the batch and related batches; Preserve the material for identification; Inspect equipment for the source; QA risk assessment before disposition",
+    "gen_status": "ok",
+    "gen_latency_s": 50.36,
+    "answer": "Based on the provided context, when foreign material is found in a product, the required actions are:\n\n* Quarantine the batch and related batches [doc-019].\n* Preserve the foreign material for identification [doc-019].\n* Inspect equipment for the source [doc-019].\n* Conduct a QA risk assessment before disposition [doc-019].",
+    "gen_note": null
+  },
+  {
+    "case_id": "syn-020",
+    "question": "A fictional deviation is overdue and its CAPA has no effectiveness check. What is required?",
+    "retrieved_ids": [
+      "doc-020",
+      "doc-007",
+      "doc-014"
+    ],
+    "retrieved_contexts": [
+      "Deviation overdue and CAPA effectiveness: Overdue deviations are escalated by age and risk, extensions require QA approval with justification, CAPA actions need owners and due dates, and effectiveness checks verify the problem did not recur before closure.",
+      "Cleaning verification failure: A failed cleaning verification result keeps equipment out of service. Quarantine product made since the last acceptable cleaning if applicable, investigate cleaning agent concentration contact time and coverage, reclean, and require passing verification before use.",
+      "Incorrect component issued: When a wrong component is issued to a batch, stop addition if not yet added, quarantine the component and batch, verify identity by independent check, reconcile inventory, and let QA decide disposition. If already added, batch impact assessment is mandatory."
+    ],
+    "reference": "Escalate by age and risk; Extensions need QA approval with justification; CAPA needs owners and due dates; Effectiveness check verifies no recurrence before closure",
+    "gen_status": "error",
+    "gen_latency_s": 0.59,
+    "answer": null,
+    "gen_note": "helper generate failed (rc=1): HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h1m1.545069596s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about"
+  }
+]

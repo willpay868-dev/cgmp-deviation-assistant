@@ -1,0 +1,19 @@
+{
+  "case_id": "pipe-001",
+  "label": "SYNTHETIC",
+  "deviation_description": "Autoclave AC-101 batch B-1042 sterilization cycle peaked below the required temperature limit and was aborted; load disposition and QA notification on record.",
+  "evidence": [
+    {
+      "record_id": "TL-pipe-001",
+      "record_type": "temperature_log",
+      "label": "SYNTHETIC",
+      "text": "SYNTHETIC temperature log for equipment AC-101, batch B-1042. Cycle started 02:10. Chamber temperature peaked at 118.4 \u00b0C at 02:31 against a required limit of 121.1 \u00b0C. Cycle aborted at 02:40. Duration outside limit: 16 minutes."
+    },
+    {
+      "record_id": "BR-pipe-001",
+      "record_type": "batch_record",
+      "label": "SYNTHETIC",
+      "text": "SYNTHETIC batch record for batch B-1042, equipment AC-101. The load was quarantined and placed on hold pending QA disposition. The operator notified QA at 02:47. Deviation DEV-331 opened."
+    }
+  ]
+}

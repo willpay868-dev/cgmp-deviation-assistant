@@ -1,0 +1,13 @@
+{
+  "case_id": "pipe-002",
+  "label": "SYNTHETIC",
+  "deviation_description": "Autoclave AC-106 batch B-1048 sterilization excursion reported by operator; temperature log not yet retrieved from the monitoring system.",
+  "evidence": [
+    {
+      "record_id": "BR-pipe-002",
+      "record_type": "batch_record",
+      "label": "SYNTHETIC",
+      "text": "SYNTHETIC batch record for batch B-1048, equipment AC-106. The load was quarantined and placed on hold pending QA disposition. The operator notified QA at 14:05. Deviation DEV-355 opened."
+    }
+  ]
+}

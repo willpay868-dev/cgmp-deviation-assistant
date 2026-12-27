@@ -1,0 +1,92 @@
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:176: DeprecationWarning: Importing answer_relevancy from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import AnswerRelevancy
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:176: DeprecationWarning: Importing context_precision from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import ContextPrecision
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:176: DeprecationWarning: Importing faithfulness from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import Faithfulness
+  from ragas.metrics import answer_relevancy, context_precision, faithfulness
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:139: DeprecationWarning: LangchainLLMWrapper is deprecated and will be removed in a future version. Use llm_factory instead: from openai import OpenAI; from ragas.llms import llm_factory; llm = llm_factory('gpt-4o-mini', client=OpenAI(api_key='...'))
+  return (LangchainLLMWrapper(HelperLLM()),
+/home/hatch/workspace/ai-engineer-roadmap/cgmp-deviation-assistant/eval/run_ragas.py:140: DeprecationWarning: LangchainEmbeddingsWrapper is deprecated and will be removed in a future version. Use the modern embedding providers instead: embedding_factory('openai', model='text-embedding-3-small', client=openai_client) or from ragas.embeddings import OpenAIEmbeddings, GoogleEmbeddings, HuggingFaceEmbeddings
+  LangchainEmbeddingsWrapper(LocalEmbeddings()))
+reusing 3 saved generation records (limit=3)
+Evaluating:   0%|          | 0/9 [00:00<?, ?it/s][judge] call 1 starting (paced, serialized)
+Exception raised in Job[0]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 83, in <module>
+    main()
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 79, in main
+    generate(args.model, args.prompt)
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 59, in generate
+    data = call(request)
+           ^^^^^^^^^^^^^
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini_api.py", line 33, in call
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=60) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+ )
+Evaluating:  11%|█         | 1/9 [01:00<08:04, 60.57s/it][judge] call 2 starting (paced, serialized)
+[judge] call 3 starting (paced, serialized)
+Exception raised in Job[1]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+})
+Evaluating:  22%|██▏       | 2/9 [01:56<06:42, 57.56s/it][judge] call 4 starting (paced, serialized)
+[judge] call 5 starting (paced, serialized)
+[judge] call 6 starting (paced, serialized)
+Evaluating:  33%|███▎      | 3/9 [03:35<07:39, 76.53s/it][judge] call 7 starting (paced, serialized)
+[judge] call 8 starting (paced, serialized)
+Evaluating:  44%|████▍     | 4/9 [05:14<07:07, 85.50s/it][judge] call 9 starting (paced, serialized)
+[judge] call 10 starting (paced, serialized)
+[judge] call 11 starting (paced, serialized)
+Evaluating:  56%|█████▌    | 5/9 [06:36<05:37, 84.45s/it][judge] call 12 starting (paced, serialized)
+[judge] call 13 starting (paced, serialized)
+Exception raised in Job[5]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h34m5.200657427s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more abou)
+Evaluating:  67%|██████▋   | 6/9 [07:20<03:31, 70.57s/it][judge] call 14 starting (paced, serialized)
+[judge] call 15 starting (paced, serialized)
+Evaluating:  78%|███████▊  | 7/9 [08:28<02:19, 69.60s/it][judge] call 16 starting (paced, serialized)
+[judge] call 17 starting (paced, serialized)
+[judge] call 18 starting (paced, serialized)
+Evaluating:  89%|████████▉ | 8/9 [09:19<01:03, 63.84s/it][judge] call 19 starting (paced, serialized)
+[judge] call 20 starting (paced, serialized)
+Exception raised in Job[8]: RuntimeError(gemini helper transport failed: helper generate failed (rc=1): HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h31m44.083794672s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more abo)
+Evaluating: 100%|██████████| 9/9 [09:41<00:00, 50.75s/it]Evaluating: 100%|██████████| 9/9 [09:41<00:00, 64.63s/it]
+{
+  "faithfulness": {
+    "mean_over_scored": 1.0,
+    "n_scored": 2,
+    "n_failed_nan": 1
+  },
+  "answer_relevancy": {
+    "mean_over_scored": 0.9007,
+    "n_scored": 2,
+    "n_failed_nan": 1
+  },
+  "context_precision": {
+    "mean_over_scored": 1.0,
+    "n_scored": 1,
+    "n_failed_nan": 2
+  }
+}
+n attempted=3 generation_ok=3
