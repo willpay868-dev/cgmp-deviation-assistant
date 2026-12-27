@@ -121,9 +121,9 @@ runs (Dec 22–26, 2026); no score was ever imputed. Full record:
   RAGAS harness + results, pipeline demo cases
 - `tests/` — pytest suite (22 tests, no mocks of code under test)
 - `docs/ARCHITECTURE.md` — component map and precise gate semantics
-- `.github/workflows/ci.yml` — CI quality gates, authored and staged
-  locally only; this repo has never been pushed
-- `TOOLS.md` — tool ledger from the original build
+- `.github/workflows/ci.yml` — CI quality gates (pytest, ruff,
+  bandit, gate eval) running on GitHub Actions
+  - `TOOLS.md` — tool ledger from the original build
 
 ## Background
 
